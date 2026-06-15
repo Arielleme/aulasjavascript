@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício - 1</title>
+</head>
+<body>
+ 
+    <h1><mark>Manipulando Elementos (tags) atraves do Js</mark>
+    <hr>
+    <img id="imagem" src="img/img1.jpg" style="width: 250px; ">
+   <br>
+    <input type="button" onclick="hashira();" value="hashira" >
+    <input type="button" onclick="oni();" value="oni" >
+    
+    
+    
+    <script>
+       function oni(){
+            let tag_imagem = document.getElementById("imagem")
+            console.log(tag_imagem)
+            tag_imagem.src="img/img2.jpg"
+       }
+       function hashira(){
+            let tag_img=document.getElementById("imagem")
+            console.log(tag_img)
+            tag_img.src="img/img1.jpg"
+       }
+      
+
+
+    </script>
+    
+</body>

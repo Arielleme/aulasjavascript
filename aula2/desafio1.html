@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio - 1</title>
+</head>
+<body>
+    <h1><mark>Manipulando Elementos (tags) atraves do Js</mark>
+    <hr>
+    <div>
+        <p>Estamos Aprendendo Js</p>
+         <p>Aprender é mt top</p>
+          <p>e bom para o aprendizado</p>
+    </div>
+    <script>
+        const tags_p = document.getElementsByTagName('p');
+        console.log(tags_p)
+        let tag_p_1 = tags_p[0]
+       
+
+        tag_p_1.style.backgroundColor="blue";
+        tag_p_1.style.color="white";
+        
+        console.log(tags_p)
+        let tag_p_2 = tags_p[2]
+       
+
+        tag_p_2.style.backgroundColor="red";
+        tag_p_2.style.color="orange";
+        tag_p_2.style.fontFamily="arial"
+        tag_p_2.style.textAlign="center";
+        tag_p_2.style.border="4px";
+        tag_p_2.style.borderStyle="solid";
+        tag_p_2.style.borderColor="black";
+
+        console.log(tags_p)
+        let tag_p_3 = tags_p[1]
+         tag_p_3.style.backgroundColor="gray";
+        tag_p_3.style.color="green";
+
+        const tags_body = document.getElementsByTagName('body');
+        console.log(tags_body)
+        let tag_body = tags_body[0]
+
+        tag_body.style.backgroundColor="pink"
+       
+
+    </script>
+    
+</body>
+</html>

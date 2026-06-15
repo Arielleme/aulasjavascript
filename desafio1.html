@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 2 - javascript</title>
+    <meta name="description" content="Aplicação para ajudar encontrar animais">
+    <meta name="keywords" content="Aplicação para ajudar encontrar animais">
+</head>
+<body>
+    <h1>Solicito informações para o usuário: PROMPT</h1>
+    <hr>
+    
+    <script>
+        window.alert("Seja bem vindo ao site");
+        let valor1= window.prompt("digite um numero: ");
+        //window.alert(valor1);
+        valor1 = parseFloat(valor1)
+        console.log(valor1);
+        let valor2= window.prompt("digite outro numero: ");
+        //window.alert(valor2);
+        valor2 = parseFloat(valor2)
+        console.log(valor2);
+        let resposta = window.confirm("Qual é operação? SOMA (OK) ou SUBTRAÇÃO (Cancel)");
+        console.log(resposta)
+        
+
+        if(resposta==true){
+           total= valor1 + valor2
+
+        }else{
+            total=valor1-valor2
+            window.confirm(total + ", você vai continuar nossa página!")
+        }
+        window.alert(total)
+
+    </script>
+    
+</body>
+</html>

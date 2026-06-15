@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Aula 01 - javascript </title>
+    <meta name="description" content="Aplicação para ajudar encontrar animais">
+    <meta name="keywords" content="Aplicação para ajudar encontrar animais">
+
+</head>
+
+<body>
+    <h1><mark>Manipulando Elementos (tags) atraves do Js</mark>
+    <hr>
+    <div>
+        <p>Estamos Aprendendo Js</p>
+         <p>Aprender é mt top</p>
+          <p>e bom para o aprendizado</p>
+    </div>
+    <script>
+        const tags_p = document.getElementsByTagName('p');
+        console.log(tags_p)
+        let tag_p_1 = tags_p[0]
+       
+
+        tag_p_1.style.backgroundColor="blue";
+        tag_p_1.style.color="white";
+
+        console.log(tags_p)
+        let tag_p_2 = tags_p[2]
+       
+
+        tag_p_2.style.backgroundColor="red";
+        tag_p_2.style.color="orange";
+
+        tag_p_2.style.textAlign="center"
+
+   
+
+       
+
+    </script>
+
+</body>
+
+
+</html>
